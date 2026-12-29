@@ -13,3 +13,5 @@ public class Main {
         scanner.close();
     }
 }
+
+we have automated the code into CI pipeline
