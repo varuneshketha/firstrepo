@@ -1,11 +1,11 @@
 package com.example;
 
 import java.io.IOException;
-import jakarta.servlet.ServletException;
-import jakarta.servlet.annotation.WebServlet;
-import jakarta.servlet.http.HttpServlet;
-import jakarta.servlet.http.HttpServletRequest;
-import jakarta.servlet.http.HttpServletResponse;
+import javax.servlet.ServletException;
+import javax.servlet.annotation.WebServlet;
+import javax.servlet.http.HttpServlet;
+import javax.servlet.http.HttpServletRequest;
+import javax.servlet.http.HttpServletResponse;
 
 @WebServlet("/hello")
 public class HelloServlet extends HttpServlet {
@@ -18,7 +18,7 @@ public class HelloServlet extends HttpServlet {
         response.setContentType("text/html");
 
         response.getWriter().println("<h1>Hello DevOps!</h1>");
-        response.getWriter().println("<h2>Java Application Deployed Successfully!</h2>");
-        response.getWriter().println("<h3>Deployed Using Jenkins CI/CD Pipeline!</h3>");
+        response.getWriter().println("<h2>Application deployed successfully!</h2>");
+        response.getWriter().println("<h3>Jenkins CI/CD Pipeline is working!</h3>");
     }
 }
